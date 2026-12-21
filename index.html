@@ -553,6 +553,15 @@
   .docs .shot .frame img{ height:100%; }
   .docs .shot:only-child{ grid-column:1 / span 2; }
   @media (max-width:600px){ .docs{ grid-template-columns:1fr; } .docs .shot:nth-child(3){ display:block; } .docs .shot:only-child{ grid-column:auto; } }
+
+  /* Sertifikat: kartu besar, 2 kolom, klik untuk memperbesar */
+  .certs{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.4rem; }
+  .cert, .cert.pending{ flex-direction:column; align-items:stretch; gap:.9rem; padding:1rem; }
+  .cert .cert-thumb{ width:100%; height:auto; aspect-ratio:1.414/1; border-radius:4px; }
+  .cert .cert-thumb img{ object-fit:contain; background:#fff; cursor:zoom-in; transition:transform .3s ease; }
+  .cert .cert-thumb img:hover{ transform:scale(1.03); }
+  .cert .cert-info{ padding:0 .2rem .2rem; }
+  @media (max-width:760px){ .certs{ grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -874,6 +883,16 @@
   document.body.appendChild(lb);
   const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.12});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  // Sertifikat: klik untuk memperbesar
+  document.querySelectorAll('.cert-thumb img').forEach(img=>{
+    const t=img.closest('.cert').querySelector('.cname');
+    img.alt=t?t.textContent.trim():'Sertifikat';
+    img.addEventListener('click',()=>{
+      lb.querySelector('img').src=img.src;
+      lb.querySelector('p').textContent=img.alt;
+      lb.classList.add('open');
+    });
+  });
   // Sembunyikan slot kosong (tambahkan ?edit di URL untuk melihat kotak slot)
   const EDIT=/[?&]edit/.test(location.search);
   if(EDIT) document.body.classList.add('edit');

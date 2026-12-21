@@ -4,6 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Melly Chandra Wardani — Data Analyst & IT Graduate</title>
+<meta name="description" content="Portofolio Melly Chandra Wardani, lulusan Teknik Informatika (IPK 3.57): analisis data, dashboard, dan riset machine learning/NLP untuk analisis sentimen.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Melly Chandra Wardani — Data Analyst & IT Graduate">
+<meta property="og:description" content="Analisis data, dashboard, dan riset machine learning/NLP. Lihat proyek dan pengalaman saya.">
+<meta property="og:image" content="https://mellychandrawardani.github.io/myporto/foto/melly-1.jpg">
+<meta name="theme-color" content="#223420">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -521,6 +527,32 @@
   .gallery .shot:hover{ transform:translateY(-4px); }
   .shot figcaption{ display:none; }
   @media (max-width:600px){ .xp-card .xp-photos{ grid-template-columns:repeat(2,1fr); } .gallery{ grid-template-columns:1fr 1fr 1fr; gap:.7rem; } .gallery .shot{ padding:.3rem; } }
+
+  /* ---- Blok foto pengalaman: ukuran tetap, isi menyesuaikan jumlah foto ---- */
+  .xp-card, .xp-card:nth-child(even), .xp-card.nophoto, .xp-card.nophoto:nth-child(even){ display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:1.8rem; align-items:center; }
+  .xp-card .xp-photos, .xp-card:nth-child(even) .xp-photos{ order:2; margin:0; width:380px; height:320px; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:.6rem; }
+  .xp-card > div:not(.xp-photos){ order:1; }
+  .xp-card.nophoto, .xp-card.nophoto:nth-child(even){ grid-template-columns:1fr; }
+  .xp-card.nophoto .xp-photos{ display:none; }
+  .xp-photos .shot{ height:100%; min-height:0; grid-column:1/-1; grid-row:1/-1; }
+  .xp-photos .frame{ height:100%; aspect-ratio:auto !important; }
+  .xp-photos .frame img{ height:100%; }
+  .xp-photos .shot:first-child:nth-last-child(2), .xp-photos .shot:last-child:nth-child(2){ grid-column:auto; grid-row:1/-1; }
+  .xp-photos .shot:first-child:nth-last-child(3){ grid-column:1; grid-row:1/-1; }
+  .xp-photos .shot:nth-child(2):nth-last-child(2){ grid-column:2; grid-row:1; }
+  .xp-photos .shot:nth-child(3):last-child{ grid-column:2; grid-row:2; }
+  .xp-photos .shot:first-child:nth-last-child(4), .xp-photos .shot:nth-child(2):nth-last-child(3), .xp-photos .shot:nth-child(3):nth-last-child(2), .xp-photos .shot:nth-child(4):last-child{ grid-column:auto; grid-row:auto; }
+  .contact-links a[hidden]{ display:none; }
+  @media (max-width:900px){
+    .xp-card, .xp-card:nth-child(even){ grid-template-columns:1fr; }
+    .xp-card .xp-photos, .xp-card:nth-child(even) .xp-photos{ order:2; width:100%; height:280px; }
+  }
+
+  /* Dokumentasi proyek: tangkapan layar 16:10 */
+  .docs .shot .frame{ aspect-ratio:16/10; }
+  .docs .shot .frame img{ height:100%; }
+  .docs .shot:only-child{ grid-column:1 / span 2; }
+  @media (max-width:600px){ .docs{ grid-template-columns:1fr; } .docs .shot:nth-child(3){ display:block; } .docs .shot:only-child{ grid-column:auto; } }
 </style>
 </head>
 <body>
@@ -558,6 +590,7 @@
   <div class="sidebar-bottom">
     <a href="mailto:chandrawardani0@gmail.com">chandrawardani0@gmail.com</a>
     <a href="https://linkedin.com/in/melly-chandra-wardani" target="_blank" rel="noopener">linkedin.com/in/melly-chandra-wardani</a>
+    <a href="https://github.com/mellychandrawardani" target="_blank" rel="noopener">github.com/mellychandrawardani</a>
     <div class="loc">Surabaya, Jawa Timur</div>
   </div>
 </aside>
@@ -574,8 +607,8 @@
     </div>
     <div class="stat-row">
       <div class="stat">
-        <div class="num">6</div>
-        <div class="lbl">PROYEK DATA</div>
+        <div class="num">7</div>
+        <div class="lbl">PROYEK</div>
       </div>
       <div class="stat">
         <div class="num">4</div>
@@ -590,7 +623,7 @@
 
   <section id="tentang">
     <h2 class="section-title">Tentang</h2>
-    <p>Saya lulusan S1 Teknik Informatika (IPK 3.57) yang terbiasa bekerja dengan data dari dua sisi: sisi teknis, seperti menyusun query dan melatih model machine learning, dan sisi komunikasi, seperti menyajikan temuan dalam laporan dan dashboard yang mudah dibaca. Pengalaman saya mencakup riset ekstraksi opini &amp; analisis sentimen berbasis aspek (ABSA) sebagai Asisten Peneliti dalam Program MBKM Riset (model SVM) sekaligus skripsi tugas akhir (model LSTM), pengelolaan data harga komoditas serta pengembangan website selama magang di DISKOMINFO, dan operasional stok &amp; laporan keuangan sebagai Supervisor. Di luar itu, saya punya rekam jejak kepemimpinan organisasi selama 4 tahun berturut-turut, mulai dari staf hingga mengoordinasikan 36 pengurus. Saat ini saya mencari peran data analyst maupun machine learning/NLP junior tempat saya bisa terus mengasah kemampuan analisis dan memberi dampak nyata lewat data dan model.</p>
+    <p>Saya lulusan S1 Teknik Informatika (IPK 3.57) yang terbiasa bekerja dengan data dari dua sisi: sisi teknis, seperti menyusun query dan melatih model machine learning, dan sisi komunikasi, seperti menyajikan temuan dalam laporan dan dashboard yang mudah dibaca. Pengalaman saya mencakup riset ekstraksi opini &amp; analisis sentimen berbasis aspek (ABSA) sebagai Asisten Peneliti dalam Program MBKM Riset (model SVM) sekaligus skripsi tugas akhir (model LSTM), pengelolaan data harga komoditas serta pengembangan website selama magang di DISKOMINFO, dan operasional stok &amp; laporan keuangan sebagai Supervisor. Saat ini saya menjalani program MagangHub sebagai operator entri data di Puskesmas Lontar, Surabaya, tempat saya menjaga kualitas data lewat pemeriksaan ulang setiap entri. Di luar itu, saya punya rekam jejak kepemimpinan organisasi selama 4 tahun berturut-turut, mulai dari staf hingga mengoordinasikan 36 pengurus. Saat ini saya mencari peran data analyst maupun machine learning/NLP junior tempat saya bisa terus mengasah kemampuan analisis dan memberi dampak nyata lewat data dan model.</p>
     <div class="gallery"><figure class="shot "><div class="frame"><img src="foto/melly-1.jpg" alt="Foto Melly Chandra Wardani" style="object-position:50% 25%"><div class="slot">foto/melly-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/melly-2.jpg" alt="Foto Melly Chandra Wardani" style="object-position:50% 25%"><div class="slot">foto/melly-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/melly-3.jpg" alt="Foto Melly Chandra Wardani" style="object-position:50% 25%"><div class="slot">foto/melly-3.jpg</div></div></figure></div>
   </section>
 
@@ -613,33 +646,28 @@
         <span class="tag">R</span>
         <span class="tag">Machine Learning</span>
         <span class="tag">LSTM</span>
+        <span class="tag">SVM</span>
+        <span class="tag">TF-IDF</span>
+        <span class="tag">VADER</span>
         <span class="tag">NLP</span>
         <span class="tag">Ekstraksi opini rule-based</span>
         <span class="tag">Aspect-Based Sentiment Analysis</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Pengelolaan Data &amp; Web</h3>
+      <div class="tags">
+        <span class="tag">Entri &amp; validasi data</span>
+        <span class="tag">Pembersihan data</span>
+        <span class="tag">Laporan berkala</span>
+        <span class="tag">Pengembangan website</span>
       </div>
     </div>
   </section>
 
   <section id="proyek">
     <h2 class="section-title">Proyek Utama</h2>
-
-    <div class="project reveal">
-      <h3>Entry Data Program Cek Kesehatan Gratis (CKG)</h3>
-      <div class="meta data-label">OPERATOR ENTRY DATA · PUSKESMAS LONTAR, SURABAYA · SEPTEMBER 2026–MARET 2027</div>
-      <p class="desc">Memindahkan hasil pemeriksaan peserta program Cek Kesehatan Gratis dari formulir kertas ke sistem digital, memeriksa ulang kesesuaian entri, dan menyiapkan rekap laporan. Sejauh ini sekitar 6.000 data telah dientri (rata-rata ±100 per hari). Halaman proyek memuat simulasi formulir entri dengan validasi kelengkapan, memakai data fiktif demi menjaga kerahasiaan data kesehatan.</p>
-      <div class="steps">
-        <div class="step"><div class="n">01</div><div class="t">Menerima formulir</div></div>
-        <div class="step"><div class="n">02</div><div class="t">Entri data</div></div>
-        <div class="step"><div class="n">03</div><div class="t">Pemeriksaan ulang</div></div>
-        <div class="step"><div class="n">04</div><div class="t">Rekap laporan</div></div>
-      </div>
-      <div class="docs"><figure class="shot "><div class="frame"><img src="foto/ckg-1.jpg" alt="Suasana entri data di puskesmas"><div class="slot">foto/ckg-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/ckg-2.jpg" alt="Simulasi formulir entri"><div class="slot">foto/ckg-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/ckg-3.jpg" alt="Rekap hasil pemeriksaan ulang"><div class="slot">foto/ckg-3.jpg</div></div></figure></div>
-      <div class="project-links">
-        <a href="https://mellychandrawardani.github.io/entry/" target="_blank" rel="noopener">Lihat Proyek</a>
-      </div>
-    </div>
-
-    <div class="project reveal">
+<div class="project reveal">
       <h3>Ekstraksi Opini &amp; Analisis Sentimen Berbasis Aspek (ABSA) dengan LSTM</h3>
       <div class="meta data-label">SKRIPSI · TEKNIK INFORMATIKA · AGUSTUS–DESEMBER 2025</div>
       <p class="desc">Mengembangkan pendekatan ekstraksi opini berbasis aturan (rule-based) yang dipadukan dengan model LSTM untuk mengenali sentimen pada tingkat aspek dalam teks ulasan rumah sakit. Proyek ini menempuh alur riset penuh, dari penyiapan data sampai evaluasi model, sebagai bagian dari tugas akhir.</p>
@@ -649,7 +677,7 @@
         <div class="step"><div class="n">03</div><div class="t">Pelatihan model LSTM</div></div>
         <div class="step"><div class="n">04</div><div class="t">Evaluasi output</div></div>
       </div>
-      <div class="docs"><figure class="shot "><div class="frame"><img src="foto/absa-1.jpg" alt="Alur pengolahan data ulasan"><div class="slot">foto/absa-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/absa-2.jpg" alt="Hasil pelatihan model LSTM"><div class="slot">foto/absa-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/absa-3.jpg" alt="Evaluasi output model"><div class="slot">foto/absa-3.jpg</div></div></figure></div>
+      <div class="docs"><figure class="shot"><div class="frame"><img src="foto/absa-1.jpg" alt="Dashboard ABSA LSTM: ringkasan akurasi"><div class="slot">foto/absa-1.jpg</div></div></figure><figure class="shot"><div class="frame"><img src="foto/absa-2.jpg" alt="Akurasi klasifikasi aspek per epoch dan dropout"><div class="slot">foto/absa-2.jpg</div></div></figure><figure class="shot"><div class="frame"><img src="foto/absa-3.jpg" alt="Confusion matrix sentimen per aspek"><div class="slot">foto/absa-3.jpg</div></div></figure></div>
       <div class="project-links">
         <a href="https://mellychandrawardani.github.io/rumahsakit/" target="_blank" rel="noopener">Lihat Proyek</a>
       </div>
@@ -659,7 +687,7 @@
       <h3>Analisis Aspek &amp; Sentimen Ulasan Rumah Sakit dengan SVM</h3>
       <div class="meta data-label">PENELITI MAHASISWA · PROGRAM MBKM RISET</div>
       <p class="desc">Membangun alat analisis interaktif berbasis SVM untuk mengenali aspek (biaya, waktu tunggu, fasilitas, pelayanan medis) dan sentimennya dari ulasan rumah sakit berbahasa Indonesia. Model klasifikasi aspek memakai SVM kernel linear dengan fitur TF-IDF, dievaluasi pada 2.000 ulasan (akurasi 85,5% pada data uji), sementara label sentimen per aspek diambil dari VADER setelah ulasan diterjemahkan ke bahasa Inggris.</p>
-      <div class="docs"><figure class="shot "><div class="frame"><img src="foto/svm-1.jpg" alt="Tampilan alat analisis"><div class="slot">foto/svm-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/svm-2.jpg" alt="Hasil klasifikasi aspek"><div class="slot">foto/svm-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/svm-3.jpg" alt="Evaluasi akurasi model"><div class="slot">foto/svm-3.jpg</div></div></figure></div>
+      <div class="docs"><figure class="shot"><div class="frame"><img src="foto/svm-1.jpg" alt="Analisis ulasan dengan model SVM"><div class="slot">foto/svm-1.jpg</div></div></figure><figure class="shot"><div class="frame"><img src="foto/svm-2.jpg" alt="Sebaran data aspek dan sentimen"><div class="slot">foto/svm-2.jpg</div></div></figure><figure class="shot"><div class="frame"><img src="foto/svm-3.jpg" alt="Evaluasi model klasifikasi aspek dan sentimen"><div class="slot">foto/svm-3.jpg</div></div></figure></div>
       <div class="project-links">
         <a href="https://mellychandrawardani.github.io/riset/" target="_blank" rel="noopener">Lihat Proyek</a>
       </div>
@@ -669,7 +697,7 @@
       <h3>Pengelolaan Data Harga Komoditas — Aplikasi PAHALA</h3>
       <div class="meta data-label">MAGANG · DISKOMINFO KABUPATEN LAMONGAN · JANUARI–FEBRUARI 2025</div>
       <p class="desc">Mengelola data pada Panel Harga Komoditas Penjualan (PAHALA), meliputi entry data harga komoditas, validasi data agar tetap akurat, penyusunan laporan berkala untuk instansi, serta evaluasi performa website untuk menemukan celah perbaikan.</p>
-      <div class="docs"><figure class="shot "><div class="frame"><img src="foto/pahala-1.jpg" alt="Panel harga komoditas PAHALA"><div class="slot">foto/pahala-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/pahala-2.jpg" alt="Entri data harga"><div class="slot">foto/pahala-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/pahala-3.jpg" alt="Laporan berkala"><div class="slot">foto/pahala-3.jpg</div></div></figure></div>
+      <div class="docs"><figure class="shot"><div class="frame"><img src="foto/pahala-1.jpg" alt="Tampilan data harga komoditas PAHALA"><div class="slot">foto/pahala-1.jpg</div></div></figure></div>
       <div class="project-links">
         <a href="https://mellychandrawardani.github.io/kp/" target="_blank" rel="noopener">Lihat Proyek</a>
       </div>
@@ -679,7 +707,7 @@
       <h3>Pengembangan Website Buku Tamu</h3>
       <div class="meta data-label">WEB DEVELOPER · DISKOMINFO KABUPATEN LAMONGAN · 2025</div>
       <p class="desc">Membangun website buku tamu digital sebagai bagian dari masa magang yang sama, untuk mendukung pencatatan kunjungan instansi secara lebih rapi dan mudah diakses.</p>
-      <div class="docs"><figure class="shot "><div class="frame"><img src="foto/bukutamu-1.jpg" alt="Halaman buku tamu"><div class="slot">foto/bukutamu-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/bukutamu-2.jpg" alt="Form pengisian tamu"><div class="slot">foto/bukutamu-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/bukutamu-3.jpg" alt="Laporan penggunaan"><div class="slot">foto/bukutamu-3.jpg</div></div></figure></div>
+      <div class="docs"><figure class="shot"><div class="frame"><img src="foto/bukutamu-1.jpg" alt="Dashboard website Buku Tamu"><div class="slot">foto/bukutamu-1.jpg</div></div></figure></div>
       <div class="project-links">
         <a href="https://bukutamu-kominfo.site.je/" target="_blank" rel="noopener">Lihat Proyek</a>
       </div>
@@ -689,7 +717,7 @@
       <h3>Analisis Katalog Amazon Prime Video</h3>
       <div class="meta data-label">STUDI KASUS · DATA ANALYST MINI COURSE · REVOU</div>
       <p class="desc">Menganalisis data katalog 9.668 judul konten Amazon Prime Video untuk melihat komposisi konten, tren pertumbuhan, dan fokus genre. Temuan utama: film mendominasi 80,8% katalog dan penambahan judul melonjak setelah 2016 — pada 2021 saja rilis 1.442 judul, lebih banyak dari gabungan 2011–2013. Empat genre teratas (Drama, Komedi, Action, Suspense) mencakup 51,6% dari seluruh tag genre, sementara genre niche seperti Animasi dan Romance jadi peluang diversifikasi katalog.</p>
-      <div class="docs"><figure class="shot "><div class="frame"><img src="foto/prime-1.jpg" alt="Komposisi katalog"><div class="slot">foto/prime-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/prime-2.jpg" alt="Tren penambahan judul"><div class="slot">foto/prime-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/prime-3.jpg" alt="Genre teratas"><div class="slot">foto/prime-3.jpg</div></div></figure></div>
+      <div class="docs"><figure class="shot"><div class="frame"><img src="foto/prime-1.jpg" alt="Temuan komposisi katalog Prime Video"><div class="slot">foto/prime-1.jpg</div></div></figure></div>
       <div class="project-links">
         <a href="https://mellychandrawardani.github.io/revoU/" target="_blank" rel="noopener">Lihat Proyek</a>
       </div>
@@ -699,21 +727,38 @@
       <h3>Dashboard Analisis Kebakaran Hutan</h3>
       <div class="meta data-label">PROYEK MANDIRI · GOOGLE BIGQUERY &amp; LOOKER STUDIO</div>
       <p class="desc">Menyusun dashboard interaktif untuk menganalisis data kebakaran hutan, dengan BigQuery sebagai sumber dan pengolah data serta Looker Studio untuk memvisualisasikan tren dan pola kejadiannya.</p>
-      <div class="docs"><figure class="shot "><div class="frame"><img src="foto/karhutla-1.jpg" alt="Tampilan dashboard"><div class="slot">foto/karhutla-1.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/karhutla-2.jpg" alt="Tren kejadian"><div class="slot">foto/karhutla-2.jpg</div></div></figure><figure class="shot "><div class="frame"><img src="foto/karhutla-3.jpg" alt="Pola per wilayah"><div class="slot">foto/karhutla-3.jpg</div></div></figure></div>
+      <div class="docs"><figure class="shot"><div class="frame"><img src="foto/karhutla-1.jpg" alt="Dashboard prediksi kebakaran hutan"><div class="slot">foto/karhutla-1.jpg</div></div></figure></div>
       <div class="project-links">
         <a href="https://datastudio.google.com/reporting/d3d24e86-4b7a-4215-85a0-ac5723bae549" target="_blank" rel="noopener">Lihat Proyek</a>
+      </div>
+    </div>
+  
+
+    <div class="project reveal">
+      <h3>Entry Data Program Cek Kesehatan Gratis (CKG)</h3>
+      <div class="meta data-label">OPERATOR ENTRY DATA · PUSKESMAS LONTAR, SURABAYA · SEPTEMBER 2026–SEKARANG (HINGGA MARET 2027)</div>
+      <p class="desc">Memindahkan hasil pemeriksaan peserta program Cek Kesehatan Gratis dari formulir kertas ke sistem digital, memeriksa ulang kesesuaian entri, dan menyiapkan rekap laporan. Masalah yang paling sering ditemukan saat pemeriksaan ulang adalah NIK yang tidak valid. Sejauh ini sekitar 6.000 data telah dientri (rata-rata ±100 per hari). Halaman proyek memuat simulasi formulir entri dengan validasi kelengkapan, memakai data fiktif demi menjaga kerahasiaan data kesehatan.</p>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><div class="t">Menerima formulir</div></div>
+        <div class="step"><div class="n">02</div><div class="t">Entri data</div></div>
+        <div class="step"><div class="n">03</div><div class="t">Pemeriksaan ulang</div></div>
+        <div class="step"><div class="n">04</div><div class="t">Rekap laporan</div></div>
+      </div>
+      <div class="docs"><figure class="shot"><div class="frame"><img src="foto/ckg-1.jpg" alt="Halaman proyek: ringkasan program"><div class="slot">foto/ckg-1.jpg</div></div></figure><figure class="shot"><div class="frame"><img src="foto/ckg-2.jpg" alt="Simulasi form entri data"><div class="slot">foto/ckg-2.jpg</div></div></figure><figure class="shot"><div class="frame"><img src="foto/ckg-3.jpg" alt="Rekap entri dan sebaran kendala"><div class="slot">foto/ckg-3.jpg</div></div></figure></div>
+      <div class="project-links">
+        <a href="https://mellychandrawardani.github.io/entry/" target="_blank" rel="noopener">Lihat Proyek</a>
       </div>
     </div>
   </section>
 
   <section id="pengalaman-kerja">
     <h2 class="section-title">Pengalaman Kerja</h2>
-    <div class="xp"><div class="xp-card  reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:4/3"><img src="foto/puskesmas-1.jpg" alt="Di UPTD Puskesmas Lontar" style="object-position:50% 60%"><div class="slot">foto/puskesmas-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:4/3"><img src="foto/puskesmas-2.jpg" alt="Bersama tim Puskesmas Lontar" style="object-position:50% 50%"><div class="slot">foto/puskesmas-2.jpg</div></div></figure></div><div><span class="xp-badge">MAGANGHUB</span><h3>Operator Data Entry</h3><div class="meta data-label">PUSKESMAS LONTAR, SURABAYA · SEPTEMBER 2026–MARET 2027 · PROGRAM MAGANGHUB</div><p>Mengentri hasil pemeriksaan peserta program Cek Kesehatan Gratis (CKG) dari formulir kertas ke sistem digital (sekitar 6.000 data, rata-rata ±100 per hari).</p><ul><li>Entri data peserta, pemeriksaan mandiri, dan layanan tenaga kesehatan</li><li>Pemeriksaan ulang entri terhadap formulir</li><li>Menjaga kerahasiaan data peserta</li><li>Menyiapkan rekap laporan</li></ul></div></div><div class="xp-card  reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:4/5"><img src="foto/jotoast-1.jpg" alt="Menu Jo Toast dan Rice Bowl" style="object-position:50% 40%"><div class="slot">foto/jotoast-1.jpg</div></div></figure></div><div><span class="xp-badge">KERJA</span><h3>Supervisor (Part-time)</h3><div class="meta data-label">JOTOAST · BANGKALAN · SEPTEMBER 2025–MEI 2026</div><p>Mengelola operasional outlet F&amp;B (toast, rice bowl, coffee) dari sisi stok dan keuangan.</p><ul><li>Pembelian stok dan bahan baku sesuai anggaran</li><li>Laporan operasional dan keuangan berkala</li></ul></div></div><div class="xp-card  reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:16/9"><img src="foto/riset-1.jpg" alt="Presentasi hasil riset" style="object-position:50% 50%"><div class="slot">foto/riset-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:3/4"><img src="foto/riset-2.jpg" alt="Sesi bimbingan riset" style="object-position:50% 50%"><div class="slot">foto/riset-2.jpg</div></div></figure></div><div><span class="xp-badge">KERJA</span><h3>Asisten Peneliti</h3><div class="meta data-label">MBKM RISET, KEMDIKBUDRISTEK · AGUSTUS–DESEMBER 2025</div><p>Riset ekstraksi opini rule-based untuk ABSA pada ulasan rumah sakit dengan model LSTM.</p><ul><li>Pengumpulan dan pelabelan data</li><li>Preprocessing teks</li><li>Pelatihan dan evaluasi model</li></ul></div></div><div class="xp-card  reveal"><div class="xp-photos pair"><figure class="shot"><div class="frame" style="aspect-ratio:3/4"><img src="foto/diskominfo-1.jpg" alt="Di Dinas Kominfo Kab. Lamongan" style="object-position:50% 50%"><div class="slot">foto/diskominfo-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:3/4"><img src="foto/diskominfo-2.jpg" alt="Bersama staf Diskominfo" style="object-position:50% 40%"><div class="slot">foto/diskominfo-2.jpg</div></div></figure></div><div><span class="xp-badge">MAGANG</span><h3>Staf Administrasi &amp; Web Developer</h3><div class="meta data-label">DISKOMINFO KAB. LAMONGAN · JANUARI–FEBRUARI 2025</div><p>Mengelola data harga komoditas di aplikasi PAHALA dan membangun website Buku Tamu.</p><ul><li>Entry data dan laporan berkala</li><li>Evaluasi performa dan tampilan website</li><li>Pengembangan website Buku Tamu</li></ul></div></div></div>
+    <div class="xp"><div class="xp-card  reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:4/3"><img src="foto/puskesmas-1.jpg" alt="Di UPTD Puskesmas Lontar" style="object-position:50% 60%"><div class="slot">foto/puskesmas-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:4/3"><img src="foto/puskesmas-2.jpg" alt="Bersama tim Puskesmas Lontar" style="object-position:50% 50%"><div class="slot">foto/puskesmas-2.jpg</div></div></figure></div><div><span class="xp-badge">MAGANGHUB</span><h3>Operator Data Entry</h3><div class="meta data-label">PUSKESMAS LONTAR, SURABAYA · SEPTEMBER 2026–SEKARANG (HINGGA MARET 2027) · PROGRAM MAGANGHUB</div><p>Mengentri hasil pemeriksaan peserta program Cek Kesehatan Gratis (CKG) dari formulir kertas ke sistem digital (sekitar 6.000 data, rata-rata ±100 per hari).</p><ul><li>Entri data peserta, pemeriksaan mandiri, dan layanan tenaga kesehatan</li><li>Pemeriksaan ulang entri terhadap formulir (temuan paling sering: NIK tidak valid)</li><li>Menjaga kerahasiaan data peserta</li><li>Menyiapkan rekap laporan</li></ul></div></div><div class="xp-card  reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:4/5"><img src="foto/jotoast-1.jpg" alt="Menu Jo Toast dan Rice Bowl" style="object-position:50% 40%"><div class="slot">foto/jotoast-1.jpg</div></div></figure></div><div><span class="xp-badge">KERJA</span><h3>Supervisor (Part-time)</h3><div class="meta data-label">JOTOAST · BANGKALAN · SEPTEMBER 2025–MEI 2026</div><p>Mengelola operasional outlet F&amp;B (toast, rice bowl, coffee) dari sisi stok dan keuangan.</p><ul><li>Pembelian stok dan bahan baku sesuai anggaran</li><li>Laporan operasional dan keuangan berkala</li></ul></div></div><div class="xp-card  reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:16/9"><img src="foto/riset-1.jpg" alt="Presentasi hasil riset" style="object-position:50% 50%"><div class="slot">foto/riset-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:3/4"><img src="foto/riset-2.jpg" alt="Sesi bimbingan riset" style="object-position:50% 50%"><div class="slot">foto/riset-2.jpg</div></div></figure></div><div><span class="xp-badge">KERJA</span><h3>Asisten Peneliti</h3><div class="meta data-label">MBKM RISET, KEMDIKBUDRISTEK · AGUSTUS–DESEMBER 2025</div><p>Riset ekstraksi opini rule-based untuk ABSA pada ulasan rumah sakit dengan model LSTM.</p><ul><li>Pengumpulan dan pelabelan data</li><li>Preprocessing teks</li><li>Pelatihan dan evaluasi model</li></ul></div></div><div class="xp-card  reveal"><div class="xp-photos pair"><figure class="shot"><div class="frame" style="aspect-ratio:3/4"><img src="foto/diskominfo-1.jpg" alt="Di Dinas Kominfo Kab. Lamongan" style="object-position:50% 50%"><div class="slot">foto/diskominfo-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:3/4"><img src="foto/diskominfo-2.jpg" alt="Bersama staf Diskominfo" style="object-position:50% 40%"><div class="slot">foto/diskominfo-2.jpg</div></div></figure></div><div><span class="xp-badge">MAGANG</span><h3>Staf Administrasi &amp; Web Developer</h3><div class="meta data-label">DISKOMINFO KAB. LAMONGAN · JANUARI–FEBRUARI 2025</div><p>Mengelola data harga komoditas di aplikasi PAHALA dan membangun website Buku Tamu.</p><ul><li>Entry data dan laporan berkala</li><li>Evaluasi performa dan tampilan website</li><li>Pengembangan website Buku Tamu</li></ul></div></div></div>
   </section>
 
   <section id="pengalaman-organisasi">
     <h2 class="section-title">Pengalaman Organisasi</h2>
-    <div class="xp"><div class="xp-card org reveal"><div class="xp-photos "><figure class="shot"><div class="frame" style="aspect-ratio:1080/1294"><img src="foto/sc-1.jpg" alt="Tim Steering Committee Diklat Anggota Baru" style="object-position:50% 50%"><div class="slot">foto/sc-1.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Koordinator Steering Committee — Diklat Anggota Baru</h3><div class="meta data-label">UKM-FT EECOM · JUL–OKT 2025</div><p>Memimpin 8 anggota SC dan menjadi jembatan komunikasi dengan Ketua OC untuk 120 peserta.</p><ul></ul></div></div><div class="xp-card org reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:1080/1225"><img src="foto/waketum-1.jpg" alt="Poster Vice General Leader" style="object-position:50% 50%"><div class="slot">foto/waketum-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:16/9"><img src="foto/waketum-2.jpg" alt="Bersama anggota EECOM" style="object-position:50% 50%"><div class="slot">foto/waketum-2.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Wakil Ketua Umum</h3><div class="meta data-label">UKM-FT EECOM · 2024</div><p>Mengoordinasikan 4 divisi dan 36 pengurus, merumuskan program kerja dan strategi organisasi.</p><ul></ul></div></div><div class="xp-card org reveal"><div class="xp-photos "><figure class="shot"><div class="frame" style="aspect-ratio:1080/1081"><img src="foto/eo-1.jpg" alt="Poster Co Event, BEE 2023" style="object-position:50% 50%"><div class="slot">foto/eo-1.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Koordinator Event Organizer — Diklat Anggota Baru</h3><div class="meta data-label">UKM-FT EECOM · AGU–OKT 2023</div><p>Memimpin 5 anggota panitia pelaksana untuk 120 peserta, dari perencanaan hingga eksekusi.</p><ul></ul></div></div><div class="xp-card org reveal"><div class="xp-photos "><figure class="shot"><div class="frame" style="aspect-ratio:1080/1068"><img src="foto/rnd-1.jpg" alt="Poster Staff RnD 2022–2023" style="object-position:50% 50%"><div class="slot">foto/rnd-1.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Staf Divisi Research and Development</h3><div class="meta data-label">UKM-FT EECOM · 2023</div><p>Merancang program peningkatan kemampuan bahasa Inggris anggota.</p><ul></ul></div></div></div>
+    <div class="xp"><div class="xp-card org reveal"><div class="xp-photos "><figure class="shot"><div class="frame" style="aspect-ratio:1080/1294"><img src="foto/sc-1.jpg" alt="Tim Steering Committee Diklat Anggota Baru" style="object-position:50% 50%"><div class="slot">foto/sc-1.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Koordinator Steering Committee — Diklat Anggota Baru</h3><div class="meta data-label">UKM-FT EECOM · JUL–OKT 2025</div><p>Memimpin 8 anggota SC dan menjadi jembatan komunikasi dengan Ketua OC untuk 120 peserta.</p><ul></ul></div></div><div class="xp-card org reveal"><div class="xp-photos"><figure class="shot"><div class="frame" style="aspect-ratio:1080/1225"><img src="foto/waketum-1.jpg" alt="Poster Vice General Leader" style="object-position:50% 50%"><div class="slot">foto/waketum-1.jpg</div></div></figure><figure class="shot"><div class="frame" style="aspect-ratio:16/9"><img src="foto/waketum-2.jpg" alt="Bersama anggota EECOM" style="object-position:50% 50%"><div class="slot">foto/waketum-2.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Wakil Ketua Umum</h3><div class="meta data-label">UKM-FT EECOM · 2024</div><p>Mengoordinasikan 4 divisi dan 36 pengurus, merumuskan program kerja dan strategi organisasi.</p><ul></ul></div></div><div class="xp-card org reveal"><div class="xp-photos "><figure class="shot"><div class="frame" style="aspect-ratio:1080/1081"><img src="foto/eo-1.jpg" alt="Poster Co Event, BEE 2023" style="object-position:50% 50%"><div class="slot">foto/eo-1.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Koordinator Event Organizer — Diklat Anggota Baru</h3><div class="meta data-label">UKM-FT EECOM · AGU–OKT 2023</div><p>Memimpin 5 anggota panitia pelaksana untuk 120 peserta, dari perencanaan hingga eksekusi.</p><ul></ul></div></div><div class="xp-card org reveal"><div class="xp-photos "><figure class="shot"><div class="frame" style="aspect-ratio:1080/1068"><img src="foto/rnd-1.jpg" alt="Poster Staff RnD 2022–2023" style="object-position:50% 50%"><div class="slot">foto/rnd-1.jpg</div></div></figure></div><div><span class="xp-badge">ORGANISASI</span><h3>Staf Divisi Research and Development</h3><div class="meta data-label">UKM-FT EECOM · 2022–2023</div><p>Merancang program peningkatan kemampuan bahasa Inggris anggota.</p><ul></ul></div></div></div>
   </section>
 
   <section id="sertifikasi">
@@ -778,6 +823,8 @@
       <div class="contact-links">
         <a href="mailto:chandrawardani0@gmail.com">chandrawardani0@gmail.com</a>
         <a href="https://linkedin.com/in/melly-chandra-wardani" target="_blank" rel="noopener">linkedin.com/in/melly-chandra-wardani</a>
+        <a href="https://github.com/mellychandrawardani" target="_blank" rel="noopener">github.com/mellychandrawardani</a>
+        <a id="cv-link" href="cv/CV-Melly-Chandra-Wardani.pdf" download hidden>↓ Unduh CV (PDF)</a>
       </div>
     </div>
   </section>
@@ -806,6 +853,9 @@
 </script>
 
 <script>
+  // Tampilkan tombol CV hanya jika file CV ada
+  (function(){ const a=document.getElementById('cv-link'); if(!a) return;
+    fetch(a.getAttribute('href'),{method:'HEAD'}).then(r=>{ if(r.ok) a.hidden=false; }).catch(()=>{}); })();
   // Placeholder bila foto belum ada + lightbox + efek muncul
   document.querySelectorAll('.shot img').forEach(img=>{
     const mark=()=>img.closest('.shot').classList.add('missing');
